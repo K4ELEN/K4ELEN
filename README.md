@@ -51,6 +51,7 @@ fields_of_interests:
   - "UI/UX"
   - "Game Development"
   - "DevOps"
+  - "Cybersecurity"
 technical_background:
   - "Full Stack Developer"
   - "DevOps Solutions Architect"
@@ -80,10 +81,3 @@ technical_background:
 
 ### ☁️ Mobile, Cloud & DevOps
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,docker,kubernetes,aws,azure,gcp,nginx,linux,git,github,githubactions,jenkins,vercel,netlify,postman,vscode,figma&theme=light&perline=9" alt="Flutter, Android Studio, Docker, Kubernetes, AWS, Azure, Google Cloud, Nginx, Linux, Git, GitHub, GitHub Actions, Jenkins, Vercel, Netlify, Postman, VS Code, Figma" />
-</p>
-
-<!-- Footer Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer" alt="Footer banner" width="100%" />
-</p>
