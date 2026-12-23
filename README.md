@@ -59,7 +59,10 @@ technical_background:
   - "Intern - Internet of Things"
   - "Intern - VLSI and FPGA Implementation"
 ```
-
+<!-- Coffee -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/K4ELEN/K4ELEN/main/coffee.jpg" alt="want a coffee?" width="400" />
+</p>
 ---
 
 ## 🚀 Some Tools I Have Used and Learned
