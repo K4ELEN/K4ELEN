@@ -81,3 +81,23 @@ technical_background:
 
 ### ☁️ Mobile, Cloud & DevOps
 <p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,docker,kubernetes,aws,azure,gcp,nginx,linux,git,github,githubactions,jenkins,vercel,netlify,postman,vscode,figma&theme=light&perline=9" alt="Flutter, Android Studio, Docker, Kubernetes, AWS, Azure, Google Cloud, Nginx, Linux, Git, GitHub, GitHub Actions, Jenkins, Vercel, Netlify, Postman, VS Code, Figma" />
+</p>
+
+### 🔐 Cybersecurity
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kali,linux,bash,powershell,python&theme=light" alt="Kali Linux, Linux, Bash, PowerShell, Python" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
+  <img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" />
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+</p>
+
+<!-- Footer Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer" alt="Footer banner" width="100%" />
+</p>
