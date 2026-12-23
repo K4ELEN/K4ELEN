@@ -59,11 +59,13 @@ technical_background:
   - "Intern - Internet of Things"
   - "Intern - VLSI and FPGA Implementation"
 ```
+
 <!-- Coffee -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/K4ELEN/K4ELEN/main/coffee.jpg" alt="want a coffee?" width="400" />
 </p>
 
+---
 
 ## 🚀 Some Tools I Have Used and Learned
 
@@ -98,6 +100,18 @@ technical_background:
   <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
   <img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box" />
   <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" />
+</p>
+
+### 🤖 AI & Chatbots
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,pytorch,tensorflow,discordjs&theme=light" alt="Python, JavaScript, TypeScript, Node.js, PyTorch, TensorFlow, Discord.js" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
 </p>
 
 <!-- Footer Banner -->
