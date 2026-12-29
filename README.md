@@ -27,8 +27,8 @@
     <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter/X" width="48" height="48" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/YOUR-INSTAGRAM-USERNAME" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="48" height="48" />
+  <a href="https://discord.com/users/YOUR-DISCORD-USER-ID" target="_blank">
+    <img src="https://skillicons.dev/icons?i=discord" alt="Discord: kae_1en" title="Discord: kae_1en" width="48" height="48" />
   </a>
 </p>
 
