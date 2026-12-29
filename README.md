@@ -27,7 +27,7 @@
     <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter/X" width="48" height="48" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://discord.com/users/YOUR-DISCORD-USER-ID" target="_blank">
+  <a href="https://discord.com/users/1524886474036613193" target="_blank">
     <img src="https://skillicons.dev/icons?i=discord" alt="Discord: kae_1en" title="Discord: kae_1en" width="48" height="48" />
   </a>
 </p>
@@ -38,7 +38,6 @@
 
 ```yaml
 name: Kaelen
-located_in: Cairo, Egypt
 current_job: Full Stack Developer
 education:
   - "Self-Taught Developer and Designer"
@@ -71,7 +70,7 @@ technical_background:
 
 <table align="center">
   <tr>
-    <td align="center" width="150"><img src="https://flagcdn.com/w80/eg.png" alt="Flag of Egypt" width="60" /><br/><b>Egypt</b><br/><sub>Home · Cairo</sub></td>
+    <td align="center" width="150"><img src="https://flagcdn.com/w80/eg.png" alt="Flag of Egypt" width="60" /><br/><b>Egypt</b></td>
     <td align="center" width="150"><img src="https://flagcdn.com/w80/sa.png" alt="Flag of Saudi Arabia" width="60" /><br/><b>Saudi Arabia</b><br/><sub>Jeddah<br/>Riyadh</sub></td>
     <td align="center" width="150"><img src="https://flagcdn.com/w80/ae.png" alt="Flag of United Arab Emirates" width="60" /><br/><b>United Arab Emirates</b><br/><sub>Sharjah<br/>Al Fahidi, Dubai</sub></td>
     <td align="center" width="150"><img src="https://flagcdn.com/w80/mx.png" alt="Flag of Mexico" width="60" /><br/><b>Mexico</b><br/><sub>Monterrey, Nuevo León</sub></td>
